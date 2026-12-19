@@ -4,6 +4,8 @@ Composable agent skills for incident management based on the National Incident M
 
 **Status:** Initial prototype for study, tabletop exercises, and workflow evaluation. Not FEMA training, certification, an official NIMS implementation, or an operational dispatch system.
 
+The revised [discovery charter](DISCOVERY.md) proposes domain-independent coordination for humans and agents. The existing skills and replay tool demonstrate human-led exercises. They do not yet implement all proposed coordination modes.
+
 ## Objective
 
 Help people maintain a common operating picture during an incident. Reduce the work necessary to coordinate a response without reducing safety, accountability, or human control.
@@ -21,7 +23,7 @@ NIMS covers three components. ICS is one structure in the command-and-coordinati
 | Communications and Information Management | [Record report](.agents/skills/record-report/SKILL.md), [Maintain situation](.agents/skills/maintain-situation/SKILL.md), [Communicate status](.agents/skills/communicate-status/SKILL.md) |
 | Cross-cutting | [Coordinate incident](.agents/skills/coordinate-incident/SKILL.md), [Write technical English](.agents/skills/write-technical-english/SKILL.md), [Run tabletop exercise](.agents/skills/run-tabletop-exercise/SKILL.md) |
 
-The skills are composable. Use only the skills that the incident needs. The coordinator is not an Incident Commander.
+The skills are composable. Use only the skills that the incident needs. In the current prototype, the agent supports human command. It does not act as the Incident Commander.
 
 ## Start
 
